@@ -8,13 +8,13 @@
 #define SNAKE_SIZE (game->snake_size)
 #define APPLE_POS (game->apple_pos)
 
-enum e_
+enum e_settings
 {
     WIDTH = 20,
     HEIGHT = 20,
     SNAKE_START_SIZE = 5,
     GAME_SPEED = 7
-}   e_settings;
+};
 
 enum e_return_values
 {
@@ -23,7 +23,7 @@ enum e_return_values
     GAME_OVER,
     WIN,
     QUIT
-}   e_return_values;
+};
 
 typedef enum e_directions
 {

@@ -1,0 +1,6 @@
+# Build output
+obj/
+snake
+
+# macOS
+.DS_Store

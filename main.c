@@ -5,7 +5,7 @@
 #include <stdbool.h>
 #include <time.h>
 
-int main()
+int main(void)
 {
     t_game  game;
 
@@ -26,7 +26,3 @@ int main()
 	disable_raw_mode(&orig);
     return OK;
 }
-
-//todo
-//gameover
-//win
