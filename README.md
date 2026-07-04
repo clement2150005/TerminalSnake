@@ -3,7 +3,7 @@
 A small Snake game that runs in the terminal, written in C. Built in an afternoon
 for fun, kept tidy afterwards.
 
-![TerminalSnake](screenshots/screenshot.png)
+![TerminalSnake](gif/gif.gif)
 
 ## Gameplay
 
