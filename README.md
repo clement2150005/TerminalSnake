@@ -17,7 +17,8 @@ The score is the number of apples eaten.
 
 ## Build and run
 
-Requires a C compiler and `make`.
+Runs on macOS and Linux (it uses `termios` for raw terminal input, so it is not
+built for native Windows). Requires a C compiler and `make`.
 
 ```sh
 make
